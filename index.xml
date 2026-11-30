@@ -8,8 +8,17 @@
     <language>en-US</language>
     <managingEditor>hi@cekrem.dev (Christian Ekrem)</managingEditor>
     <webMaster>hi@cekrem.dev (Christian Ekrem)</webMaster>
-    <lastBuildDate>Fri, 20 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://cekrem.github.io/index.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[New contract, new stack, new blog theme & the same dream of functional programming]]></title>
+      <link>https://cekrem.github.io/posts/new-contract-new-theme-functional-go/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <author>hi@cekrem.dev (Christian Ekrem)</author>
+      <guid>https://cekrem.github.io/posts/new-contract-new-theme-functional-go/</guid>
+      <description><![CDATA[<p>As you&rsquo;ve hopefully discovered, my blog runs a bit lighter and faster now. It grew over time, like most software tend to do, and gathered dust some places and bloat others. Lo and behold this new <a href="https://bearblog.dev">bearblog</a> inspired thing, though: Almost no JS, and a lot less of Everything Else as well.</p>
+<p>&hellip;Except ridiculous CSS, there&rsquo;s a bit <em>more</em> of that because I wanted to make the &ldquo;random recommendation&rdquo; part on <a href="https://cekrem.github.io/">the home page</a> <em>not</em> rely on JS for randomness 🤓.</p>]]></description>
+    </item>
     <item>
       <title>If you stop writing code, you also get worse at reviewing it</title>
       <link>https://cekrem.github.io/posts/if-you-stop-writing-code-you-also-get-worse-at-reviewing-it/</link>

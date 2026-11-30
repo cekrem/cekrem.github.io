@@ -21,7 +21,8 @@
     --border-radius: 2px;
     --iframe-filter: filter: invert(98%) sepia(1%) saturate(28%)
       hue-rotate(175deg) brightness(115%) contrast(87%);
-    --transition: all 0.2s linear;
+    --transition: all 0.2s linear allow-discrete;
+    --slow-transition: all 1s linear allow-discrete;
     --always-green-color: var(--main-color);
 
     interpolate-size: allow-keywords;
@@ -264,9 +265,7 @@
     grid-template-rows: 1fr;
 
     height: auto;
-    transition: all 1s linear;
-    transition-behavior: allow-discrete;
-    interpolate-size: allow-keywords;
+    transition: var(--slow-transition);
     @starting-style {
       height: 0;
       opacity: 0;
@@ -315,19 +314,20 @@
 
   /* widgets etc */
   #livestats {
-    transition: var(--transition);
-    opacity: 0;
+    opacity: 1;
     height: 1em;
     overflow: clip;
+    border-left: solid thick var(--link-color);
+    padding-left: 0.5em;
+    transition: var(--slow-transition);
+
     iframe {
       filter: var(--iframe-filter);
     }
-  }
 
-  #livestats.loaded {
-    opacity: 1;
-    border-left: solid thick var(--link-color);
-    padding-left: 0.5em;
+    @starting-style {
+      opacity: 0;
+    }
   }
 
   form {

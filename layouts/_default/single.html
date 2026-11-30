@@ -12,7 +12,12 @@
 </div>
 {{ end }}
 
-<div id="livestats"></div>
+<div id="livestats">
+  <iframe
+    src="https://livestats.lamdera.app?{{ .Permalink | safeURL }}"
+    frameborder="0"
+  ></iframe>
+</div>
 <content> {{ .Content }} </content>
 
 {{ end }} {{ if not .Params.hideReply }} {{ with .Site.Params.author.email }}
@@ -24,16 +29,4 @@
   </a>
 </p>
 
-{{ end }} {{ end }}
-
-<script>
-  const target = document.getElementById("livestats");
-  const iframe = document.createElement("iframe");
-
-  iframe.frameBorder = "0";
-  iframe.src = "https://livestats.lamdera.app?{{ .Permalink | safeURL }}";
-  iframe.onload = () => (target.className = "loaded");
-
-  target.appendChild(iframe);
-</script>
-{{ end }}
+{{ end }} {{ end }} {{ end }}

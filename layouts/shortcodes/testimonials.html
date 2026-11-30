@@ -5,20 +5,25 @@ $path }} {{ with . | transform.Unmarshal }} {{ $data = . }} {{ end }} {{ else }}
 <section>
   <h2 class="center">
     A
-    <span
-      class="button pseudo"
-      title="onclick='document.getElementById('testimonials').style.setProperty('--seed', Math.random())'"
-      onclick="
-        document
-          .getElementById('testimonials')
-          .style.setProperty('--seed', Math.random())
-      "
-      >random</span
-    >
+    <span class="pseudo" title="as in css random">random</span>
     recommendation:
   </h2>
   <div id="testimonials" style="--seed: random(0, 100)">
+    <div class="entry" style="order: 999">
+      <h3>Wow. You actually went through all!</h3>
+      <p>
+        If I didn't insist on making this
+        <a
+          href="https://github.com/cekrem/cekrem.github.io/blob/master/layouts/shortcodes/testimonials.html"
+          >tiny widget</a
+        >
+        without any(!) JavaScript, I'd be happy to take you to the start of the
+        list... <a href="mailto:hi@cekrem.dev">Let me know</a> if you have a
+        good && nerdy idea as to how I can solve it, please!
+      </p>
+    </div>
     {{ range $index, $_ := $data }}
+    <input type="checkbox" id="checkbox-{{$index}}" hidden />
     <div class="entry" style="--index: {{$index}}">
       <img src="/images/testimonial/{{ .image }}" />
       <h3><a href="{{ .link }}">{{ .name }}</a></h3>
@@ -27,6 +32,8 @@ $path }} {{ with . | transform.Unmarshal }} {{ $data = . }} {{ end }} {{ else }}
       <p>{{ .text }}</p>
       <p>—</p>
       <time> {{ .date }} </time>
+
+      <label class="button" for="checkbox-{{$index}}">More...</label>
     </div>
     {{ end}}
   </div>

@@ -36,8 +36,8 @@ Here are some less obscure semi-modern CSS things that make transitions and init
 
 - The live "`n` people reading this right now" thing on top is [Lamdera in an iframe](https://github.com/cekrem/live-stats) (of course 😆). Fading in with `@starting-style`.
 - The Search widget is still Elm, and that's not about to change. It's hacky, but it works!
-- Sadly, for now, the _button_ on [home](/) that shuffles the recommendation entries does `document.getElementById('testimonials').style.setProperty('--seed', Math.random())`
-  - I've experimented with checkbox-hack-ish solutions with _only_ CSS, but so far they're too hacky even for my own blog (which says a lot). If you mange to [solve it in a clean way without _any_ JS](https://github.com/cekrem/cekrem.github.io/blob/master/layouts/shortcodes/testimonials.html), you'll get a shoutout in my next blog post though!
+- ~~Sadly, for now, the _button_ on [home](/) that shuffles the recommendation entries does `document.getElementById('testimonials').style.setProperty('--seed', Math.random())`~~
+  - ~~I've experimented with checkbox-hack-ish solutions with _only_ CSS, but so far they're too hacky even for my own blog (which says a lot). If you mange to [solve it in a clean way without _any_ JS](https://github.com/cekrem/cekrem.github.io/blob/master/layouts/shortcodes/testimonials.html), you'll get a shoutout in my next blog post though!~~ **UPDATE: no more js left there, fixed it!!**
 
 <small>(Why this obsession to not use JS, you ask? Well, I like to solve interesting problems, that's the main reason. Constraints are fun! Also, I'd like to battle the inclination towards always using JS for everything!)</small>
 

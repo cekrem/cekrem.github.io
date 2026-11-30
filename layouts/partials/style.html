@@ -265,13 +265,19 @@
     grid-template-rows: 1fr;
 
     height: auto;
+    overflow: hidden;
+
     transition: var(--slow-transition);
     @starting-style {
       height: 0;
       opacity: 0;
     }
 
-    overflow: hidden;
+    input:checked + .entry {
+      display: none;
+      height: 0;
+    }
+
     .entry {
       margin: auto;
       padding: 1em;

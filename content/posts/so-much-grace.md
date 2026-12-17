@@ -1,7 +1,7 @@
 +++
 date = 2026-12-17
 title = "There's so much Grace"
-description = "TODO"
+description = "Let's be overwhelmed!"
 tags = ["faith", "jesus", "testimony"]
 draft = false
 +++

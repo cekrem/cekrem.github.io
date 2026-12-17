@@ -8,8 +8,18 @@
     <language>en-US</language>
     <managingEditor>hi@cekrem.dev (Christian Ekrem)</managingEditor>
     <webMaster>hi@cekrem.dev (Christian Ekrem)</webMaster>
-    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://cekrem.github.io/index.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>There's so much Grace</title>
+      <link>https://cekrem.github.io/posts/so-much-grace/</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <author>hi@cekrem.dev (Christian Ekrem)</author>
+      <guid>https://cekrem.github.io/posts/so-much-grace/</guid>
+      <description><![CDATA[<p>As I was about to start reading Lamentations this morning, I found this comment on <a href="https://netbible.org/bible/Lamentations+1">its opening verse</a>:</p>
+<blockquote>
+<p>Bringing someone to his senses is censure, which makes one think. Bewailing one&rsquo;s fate is latent censure and artfully helps to bring salvation, albeit under stealth. The Lord made use of this by Jeremiah: &ldquo;The prominent lady among the nations has become a widow!&rdquo; In the end, the system God pursues to inspire fear is the source of salvation. And it is the prerogative of goodness to save. For it is indeed noble not to sin, but it is good also for the sinner to repent, just as it is best to be always in good health but well to recover from disease. Sick, we truly stand in need of the Savior; having wandered, of one to guide us; blind, of one to lead us to the light; dead, we need life; sheep, we need a shepherd; we who are children need a tutor, while universal humanity stands in need of Jesus; so that we may not continue intractable and sinners to the end and thus fall into condemnation but may be separated from the chaff and stored up in the paternal garner.</p>]]></description>
+    </item>
     <item>
       <title><![CDATA[New contract, new stack, new blog theme && the same dream of functional programming]]></title>
       <link>https://cekrem.github.io/posts/new-contract-new-theme-functional-go/</link>
